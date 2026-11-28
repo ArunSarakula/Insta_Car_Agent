@@ -1,0 +1,47 @@
+{
+  "format": "reel",
+  "status": "approved",
+  "id": "fa57a6c0",
+  "scheduled_for": "2026-12-04T19:30:00+05:30",
+  "youtube_at": "2026-12-04T19:30:00+05:30",
+  "title": "FASTag local toll pass",
+  "hook": "Live near a toll plaza? There's a new FASTag pass for you",
+  "instagram_hook": "Near a toll? | New FASTag pass",
+  "youtube_title": "FASTag local annual pass: toll pass for people living near a toll plaza",
+  "caption": "Live near a toll plaza? There's a new FASTag pass for you\n\n• For homes within 20 km of a highway toll plaza\n• ₹1,500 a year outside city limits, ₹3,000 inside\n• Works only at that one plaza, not like the national annual pass\n\nDo you cross a toll every day? 👇",
+  "hashtags": [
+    "#FASTag",
+    "#TollPlaza",
+    "#CarTips",
+    "#IndianRoads",
+    "#DecodeTheDrive"
+  ],
+  "youtube_description": "FASTag local annual pass: toll pass for people living near a toll plaza\n\n• For homes within 20 km of a highway toll plaza\n• ₹1,500 a year outside city limits, ₹3,000 inside\n• Works only at that one plaza, not like the national annual pass\n\nDo you cross a toll every day? 👇",
+  "youtube_tags": [
+    "fastag",
+    "fastag annual pass",
+    "fastag local pass",
+    "toll plaza pass",
+    "toll tax",
+    "fastag new rules"
+  ],
+  "youtube_hashtags": [
+    "#FASTag",
+    "#TollPlaza"
+  ],
+  "media_files": [
+    "media/fa57a6c0/reel.mp4"
+  ],
+  "voice": "en-IN-Chirp3-HD-Charon",
+  "voice_lines": [
+    "Live near a toll plaza? There's a new FASTag pass for you.",
+    "If you live within twenty kilometres of a highway toll plaza, you can buy a local annual pass for that one plaza.",
+    "It's fifteen hundred rupees a year if the plaza is outside city limits, and three thousand if it's inside.",
+    "That beats paying three hundred and sixty rupees every month, if you cross that plaza through the year.",
+    "It works only at that one plaza. For long trips, the national annual pass is a different product.",
+    "Do you cross a toll every day? Comment below."
+  ],
+  "voiced": true,
+  "reel_style": "3d-explainer",
+  "source_file": "week-dec-1/28-fastag-local-pass-3D-EXPLAINER.mp4"
+}

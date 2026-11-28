@@ -1,0 +1,47 @@
+{
+  "format": "reel",
+  "status": "approved",
+  "id": "c01d3a1b",
+  "scheduled_for": "2026-12-03T19:30:00+05:30",
+  "youtube_at": "2026-12-03T19:30:00+05:30",
+  "title": "Cold mornings and your car",
+  "hook": "Winter mornings are hard on your car",
+  "instagram_hook": "Cold mornings? | Your car feels it",
+  "youtube_title": "Car problems on cold winter mornings: battery, tyres and engine oil",
+  "caption": "Winter mornings are hard on your car. Here's why\n\n• Cold battery has less power just when the engine needs more\n• Tyre pressure drops, so check it in the morning\n• Thick oil: start, then drive gently. No long idling\n\nDoes your car struggle on winter mornings? 👇",
+  "hashtags": [
+    "#WinterCarCare",
+    "#CarCare",
+    "#CarTips",
+    "#CarMaintenance",
+    "#DecodeTheDrive"
+  ],
+  "youtube_description": "Car problems on cold winter mornings: battery, tyres and engine oil\n\n• Cold battery has less power just when the engine needs more\n• Tyre pressure drops, so check it in the morning\n• Thick oil: start, then drive gently. No long idling\n\nDoes your car struggle on winter mornings? 👇",
+  "youtube_tags": [
+    "winter car care",
+    "car battery in winter",
+    "cold start car",
+    "tyre pressure in winter",
+    "car tips",
+    "winter driving tips"
+  ],
+  "youtube_hashtags": [
+    "#WinterCarCare",
+    "#CarTips"
+  ],
+  "media_files": [
+    "media/c01d3a1b/reel.mp4"
+  ],
+  "voice": "en-IN-Chirp3-HD-Charon",
+  "voice_lines": [
+    "Winter mornings are hard on your car. Here's why.",
+    "Cold slows the chemistry inside your battery, so it has less power just when the engine needs more to start.",
+    "Tyre pressure drops in the cold too, so check it in the morning before you drive.",
+    "And engine oil is thicker when cold. Start the car, then drive gently for the first few minutes.",
+    "No need for long idling. Gentle driving warms it up faster.",
+    "Does your car struggle on winter mornings? Comment below."
+  ],
+  "voiced": true,
+  "reel_style": "3d-explainer",
+  "source_file": "week-dec-1/31-cold-mornings-3D-EXPLAINER.mp4"
+}
