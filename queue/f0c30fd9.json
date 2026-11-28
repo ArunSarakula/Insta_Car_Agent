@@ -1,0 +1,47 @@
+{
+  "format": "reel",
+  "status": "approved",
+  "id": "f0c30fd9",
+  "scheduled_for": "2026-12-12T19:30:00+05:30",
+  "youtube_at": "2026-12-12T19:30:00+05:30",
+  "title": "Driving in fog: the right lights",
+  "hook": "Driving in fog? Most people use the wrong lights",
+  "instagram_hook": "Driving in fog? | Wrong lights?",
+  "youtube_title": "Driving in fog: which lights to use (high beam vs low beam vs fog lamps)",
+  "caption": "Driving in fog? Most people use the wrong lights\n\n• High beam bounces off the fog and blinds you. Use low beam and fog lamps\n• Hazards only when you've stopped, not while moving\n• Slow down, keep a big gap, follow the left edge line\n\nWhich light do you use in fog? 👇",
+  "hashtags": [
+    "#FogDriving",
+    "#WinterDriving",
+    "#CarTips",
+    "#DrivingTips",
+    "#DecodeTheDrive"
+  ],
+  "youtube_description": "Driving in fog: which lights to use (high beam vs low beam vs fog lamps)\n\n• High beam bounces off the fog and blinds you. Use low beam and fog lamps\n• Hazards only when you've stopped, not while moving\n• Slow down, keep a big gap, follow the left edge line\n\nWhich light do you use in fog? 👇",
+  "youtube_tags": [
+    "driving in fog",
+    "fog driving tips",
+    "fog lights",
+    "high beam vs low beam",
+    "winter driving tips",
+    "car tips"
+  ],
+  "youtube_hashtags": [
+    "#FogDriving",
+    "#CarTips"
+  ],
+  "media_files": [
+    "media/f0c30fd9/reel.mp4"
+  ],
+  "voice": "en-IN-Chirp3-HD-Charon",
+  "voice_lines": [
+    "Driving in fog? Most people use the wrong lights.",
+    "High beam makes it worse. The light bounces back off the fog and blinds you.",
+    "Use low beam, and fog lamps if your car has them.",
+    "Don't drive with hazard lights on. Others can't tell if you're moving or stopped. Use them only when you've stopped.",
+    "Slow down, keep a big gap, and follow the left edge line, not the tail lights in front.",
+    "Save this for your next foggy morning."
+  ],
+  "voiced": true,
+  "reel_style": "3d-explainer",
+  "source_file": "week-dec-1/30-fog-driving-3D-EXPLAINER.mp4"
+}
