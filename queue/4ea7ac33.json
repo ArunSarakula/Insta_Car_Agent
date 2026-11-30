@@ -1,0 +1,47 @@
+{
+  "format": "reel",
+  "status": "approved",
+  "id": "4ea7ac33",
+  "scheduled_for": "2026-12-15T19:30:00+05:30",
+  "youtube_at": "2026-12-15T19:30:00+05:30",
+  "title": "Heater vs AC in winter",
+  "hook": "In winter, does the heater cost you mileage?",
+  "instagram_hook": "Heater or AC? | Mileage in winter",
+  "youtube_title": "Car heater vs AC in winter: which one affects mileage?",
+  "caption": "In winter, does the heater cost you mileage?\n\n• Heater uses hot coolant the engine already makes, so it's almost free\n• The AC button runs the compressor, and that uses fuel\n• For warmth: heater on, AC off. AC only to clear a foggy windscreen\n\nHeater or AC, which do you use? 👇",
+  "hashtags": [
+    "#CarHeater",
+    "#WinterCarCare",
+    "#CarTips",
+    "#Mileage",
+    "#DecodeTheDrive"
+  ],
+  "youtube_description": "Car heater vs AC in winter: which one affects mileage?\n\n• Heater uses hot coolant the engine already makes, so it's almost free\n• The AC button runs the compressor, and that uses fuel\n• For warmth: heater on, AC off. AC only to clear a foggy windscreen\n\nHeater or AC, which do you use? 👇",
+  "youtube_tags": [
+    "car heater",
+    "car heater vs ac",
+    "does car heater affect mileage",
+    "winter car tips",
+    "car ac mileage",
+    "car tips"
+  ],
+  "youtube_hashtags": [
+    "#CarHeater",
+    "#CarTips"
+  ],
+  "media_files": [
+    "media/4ea7ac33/reel.mp4"
+  ],
+  "voice": "en-IN-Chirp3-HD-Charon",
+  "voice_lines": [
+    "In winter, does the heater cost you mileage?",
+    "Almost not. The heater uses hot coolant from the engine, so it's heat your engine already makes.",
+    "The fan uses a little power, but there's no compressor running.",
+    "The AC button is different. It runs the compressor, and that uses fuel.",
+    "So for warmth, use the heater with the AC off. Turn the AC on only to clear a foggy windscreen.",
+    "Heater or AC, which do you use? Comment below."
+  ],
+  "voiced": true,
+  "reel_style": "3d-explainer",
+  "source_file": "week-dec-1/33-heater-vs-ac-3D-EXPLAINER-v2.mp4"
+}
