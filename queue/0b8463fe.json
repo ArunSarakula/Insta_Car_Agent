@@ -115,7 +115,7 @@
   "music": "upbeat",
   "idea_id": "i08",
   "scheduled_for": "2026-12-01T19:30:00+05:30",
-  "status": "approved",
+  "status": "published",
   "id": "0b8463fe",
   "voiced": true,
   "voice": "en-IN-Chirp3-HD-Charon",
@@ -156,5 +156,7 @@
     "ev regen",
     "ev india"
   ],
-  "youtube_id": "2SMWWt0L87M"
+  "youtube_id": "2SMWWt0L87M",
+  "media_id": "18084399695376218",
+  "published_at": "2026-12-01T19:39:02.759385+05:30"
 }
