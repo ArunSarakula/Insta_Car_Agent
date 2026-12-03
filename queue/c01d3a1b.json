@@ -1,6 +1,6 @@
 {
   "format": "reel",
-  "status": "approved",
+  "status": "published",
   "id": "c01d3a1b",
   "scheduled_for": "2026-12-03T19:30:00+05:30",
   "youtube_at": "2026-12-03T19:30:00+05:30",
@@ -43,5 +43,8 @@
   ],
   "voiced": true,
   "reel_style": "3d-explainer",
-  "source_file": "week-dec-1/31-cold-mornings-3D-EXPLAINER.mp4"
+  "source_file": "week-dec-1/31-cold-mornings-3D-EXPLAINER.mp4",
+  "media_id": "18020452877979336",
+  "published_at": "2026-12-03T19:38:27.922152+05:30",
+  "youtube_id": "wIh4_cM313U"
 }
