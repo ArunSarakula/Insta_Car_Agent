@@ -1,6 +1,6 @@
 {
   "format": "reel",
-  "status": "approved",
+  "status": "published",
   "id": "fa57a6c0",
   "scheduled_for": "2026-12-04T19:30:00+05:30",
   "youtube_at": "2026-12-04T19:30:00+05:30",
@@ -43,5 +43,8 @@
   ],
   "voiced": true,
   "reel_style": "3d-explainer",
-  "source_file": "week-dec-1/28-fastag-local-pass-3D-EXPLAINER.mp4"
+  "source_file": "week-dec-1/28-fastag-local-pass-3D-EXPLAINER.mp4",
+  "media_id": "18125476279988341",
+  "published_at": "2026-12-04T19:36:03.539117+05:30",
+  "youtube_id": "QlCLWt0SQ04"
 }
