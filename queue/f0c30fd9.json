@@ -1,6 +1,6 @@
 {
   "format": "reel",
-  "status": "approved",
+  "status": "published",
   "id": "f0c30fd9",
   "scheduled_for": "2026-12-05T19:30:00+05:30",
   "youtube_at": "2026-12-05T19:30:00+05:30",
@@ -43,5 +43,8 @@
   ],
   "voiced": true,
   "reel_style": "3d-explainer",
-  "source_file": "week-dec-1/30-fog-driving-3D-EXPLAINER.mp4"
+  "source_file": "week-dec-1/30-fog-driving-3D-EXPLAINER.mp4",
+  "media_id": "17917609413287238",
+  "published_at": "2026-12-05T19:30:00.000113+05:30",
+  "youtube_id": "4biWE0wL_I8"
 }
