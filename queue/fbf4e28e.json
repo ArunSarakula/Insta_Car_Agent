@@ -159,7 +159,7 @@
   "music": "epic",
   "idea_id": "i09",
   "scheduled_for": "2026-12-06T19:30:00+05:30",
-  "status": "approved",
+  "status": "published",
   "id": "fbf4e28e",
   "voiced": true,
   "voice": "en-IN-Chirp3-HD-Charon",
@@ -198,5 +198,8 @@
     "hybrid vs ev cars",
     "hybrid vs ev explained",
     "hybrid or ev india"
-  ]
+  ],
+  "media_id": "18119655755009614",
+  "published_at": "2026-12-06T19:30:00.000102+05:30",
+  "youtube_id": "FNnSjU5J9AU"
 }
