@@ -2,7 +2,7 @@
   "format": "reel",
   "reel_style": "board",
   "layout": "big3d",
-  "status": "approved",
+  "status": "published",
   "id": "d30f1aa1",
   "scheduled_for": "2026-12-09T19:30:00+05:30",
   "save_tip": "Slow start is the first warning",
@@ -140,5 +140,7 @@
     "car battery drain",
     "car battery tips"
   ],
-  "youtube_id": "KoBh5zcDuh4"
+  "youtube_id": "KoBh5zcDuh4",
+  "media_id": "18386914597300717",
+  "published_at": "2026-12-09T19:37:37.942905+05:30"
 }
