@@ -2,7 +2,7 @@
   "format": "reel",
   "reel_style": "board",
   "layout": "captions",
-  "status": "approved",
+  "status": "published",
   "id": "2ca822be",
   "scheduled_for": "2026-12-12T19:30:00+05:30",
   "save_tip": "Keeping it long? December wins",
@@ -153,5 +153,8 @@
     "best time to buy car india",
     "year end car discount",
     "december car offers"
-  ]
+  ],
+  "media_id": "18082385777419114",
+  "published_at": "2026-12-12T19:30:00.000154+05:30",
+  "youtube_id": "DCktZ9FclbA"
 }
